@@ -1,41 +1,92 @@
-<h1 align="center">Selam Ben bluethedeveloper</h1>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
-
-
-
-<h3 align="left">Görüntülenme:</h3>
-
-###
-
 <div align="center">
-  <img src="https://count.getloli.com/@:bluethegamer123?theme=gelbooru&padding=3&offset=10&scale=0.8&align=top&pixelated=1&darkmode=auto"  />
-</div>
 
-###
+# bluethedeveloper
+### Senior Software Developer & AI Systems Engineer
 
+<p>
+  Turkish (Native) • English • Russian • German • French
+</p>
+
+<img src="https://count.getloli.com/@:bluethegamer123?theme=gelbooru&padding=3&offset=10&scale=0.8&align=top&pixelated=1&darkmode=auto" alt="Visitor Counter" />
+
+<br><br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-<h3 align="left">Bildiğim diller:</h3>
-<p> </p>
+### About Me
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Static Badge](https://img.shields.io/badge/Paper%20mc-222a37?style=for-the-badge&logo=openjdk&logoSize=3&color=%23222a37)
+<p>
+  I am a <b>Senior Software Developer & AI Engineer</b> from Turkey.<br>
+  My work focuses on <b>peak-level performance optimization</b>, low-level systems architecture (<b>Assembly, Rust, C/C++</b>), custom compilers, native AI engines, and high-concurrency infrastructures. I build software both for the technical challenge and to solve global problems.
+</p>
 
+<p>
+  <i>Open for custom plugin development, architecture design, and code consulting.<br>
+</p>
 
-<h3>Kullandığım Uygulamalar:</h3>
-
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-</div>
-
-###
-
+<br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-###
+### Projects & Active R&D
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>KernelConvert</b><br>
+      <code>IN DEVELOPMENT</code><br><br>
+      Linux is an application that processes Windows, macOS, and other Linux file types faster, more securely, and using less space and system resources than Wine.
+    </td>
+    <td align="center" width="50%">
+      <b>Lexer</b><br>
+      <code>PRIVATE • MAYBE PUBLIC LATER</code><br><br>
+      My own proprietary programming language featuring a custom parser, syntax, and compiler architecture.
+    </td>
+  </tr>
+</table>
 
-###
+<br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### Languages & Frameworks
+
+<br>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/github/explore/main/topics/assembly/assembly.png" width="48" height="48" alt="Assembly" />
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,cs,java,py,js,html,css,nextjs,react,nodejs,godot" />
+</p>
+
+<br>
+
+### Software & Tools
+
+<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,idea,vscode,mysql,supabase,vercel,git,github" />
+</p>
+
+<br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### Contribution Activity
 
 <img src="https://raw.githubusercontent.com/bluethegamer123/bluethegamer123/output/snake.svg" alt="Snake animation" />
 
-###
+<br><br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+
+### Contact
+
+<p align="center">
+  <a href="https://discord.com/users/mavis_bluee">
+    <img src="https://img.shields.io/badge/Discord-mavis__bluee-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:bluethedevs@proton.me">
+    <img src="https://img.shields.io/badge/Email-bluethedevs%40proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" />
+  </a>
+</p>
+
+<br>
+
+<sub><b>Environment:</b> CachyOS Linux • AMD Ryzen 5 3500U • Radeon Vega 8 • 16 GB RAM • NVMe SSD</sub>
+
+</div>
