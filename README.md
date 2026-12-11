@@ -1,44 +1,48 @@
 <div align="center">
 
-# bluethedeveloper
-### Senior Software Developer & AI Systems Engineer
+# Bluethe_dev
+### Just a simple software developer
+<br>
 
 <p>
-  Turkish (Native) • English • Russian • German • French
+  🇹🇷 <b>Turkish</b> (Native) • 🇬🇧 <b>English</b> (C1) • 🇩🇪 <b>German</b> (B1) • 🇷🇺 <b>Russian</b> (B1) • 🇫🇷 <b>French</b> (B1)
 </p>
 
-<img src="https://count.getloli.com/@:bluethegamer123?theme=gelbooru&padding=3&offset=10&scale=0.8&align=top&pixelated=1&darkmode=auto" alt="Visitor Counter" />
-
+<img src="https://count.getloli.com/@:bluethe_dev_counter?theme=gelbooru&padding=3&offset=0&scale=0.8&align=top&pixelated=1&darkmode=auto" alt="Visitor Counter" />
 <br><br>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-### About Me
+
+> *"Just a hobby, won't be big and professional like gnu."*  
+> — Linus Torvalds
+
+
+### ⚡ About Me
 
 <p>
-  I am a <b>Senior Software Developer & AI Engineer</b> from Turkey.<br>
-  My work focuses on <b>peak-level performance optimization</b>, low-level systems architecture (<b>Assembly, Rust, C/C++</b>), custom compilers, native AI engines, and high-concurrency infrastructures. I build software both for the technical challenge and to solve global problems.
-</p>
-
-<p>
-  <i>Open for custom plugin development, architecture design, and code consulting.<br>
+  I'm just a self-taught developer who codes purely for fun and curiosity.<br>
+  No corporate titles, no buzzwords. I just enjoy writing code, understanding how computers work under the hood, and building things from scratch.<br>
+  Most of my free time goes into tinkering with <b>Rust</b>, playing with custom language design, and seeing how much performance I can squeeze out of minimal hardware.
 </p>
 
 <br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-### Projects & Active R&D
+### 🛠️ Projects & Experiments
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <b>KernelConvert</b><br>
-      <code>IN DEVELOPMENT</code><br><br>
-      Linux is an application that processes Windows, macOS, and other Linux file types faster, more securely, and using less space and system resources than Wine.
+      <b>Lexer</b><br>
+      <code>CUSTOM PROGRAMMING LANGUAGE</code><br><br>
+      A dynamic, lightweight toy programming language and runtime built entirely from scratch in <b>Rust</b>.<br>
+      Features custom parsing, syntax design, type-coercion, and built-in UI/terminal tooling.
     </td>
     <td align="center" width="50%">
-      <b>Lexer</b><br>
-      <code>PRIVATE • MAYBE PUBLIC LATER</code><br><br>
-      My own proprietary programming language featuring a custom parser, syntax, and compiler architecture.
+      <b>KernelConvert</b><br>
+      <code>EXPERIMENTAL SYSTEM UTILITY</code><br><br>
+      An experimental Linux tool exploring cross-platform binary processing and execution with a lightweight footprint and strict resource optimization.
     </td>
   </tr>
 </table>
@@ -46,7 +50,7 @@
 <br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-### Languages & Frameworks
+### 💻 Languages & Frameworks
 
 <br>
 <p align="center">
@@ -56,7 +60,7 @@
 
 <br>
 
-### Software & Tools
+### 🧰 Software & Tools
 
 <br>
 <p align="center">
@@ -66,14 +70,14 @@
 <br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-### Contribution Activity
+### 📈 Activity
 
 <img src="https://raw.githubusercontent.com/bluethegamer123/bluethegamer123/output/snake.svg" alt="Snake animation" />
 
 <br><br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
-### Contact
+### 📬 Contact
 
 <p align="center">
   <a href="https://discord.com/users/mavis_bluee">
@@ -87,6 +91,7 @@
 
 <br>
 
-<sub><b>Environment:</b> CachyOS Linux • AMD Ryzen 5 3500U • Radeon Vega 8 • 16 GB RAM • NVMe SSD</sub>
+<sub><b>Environment:</b> CachyOS Linux • AMD Ryzen 5 3500U • Radeon Vega 8 • 16 GB RAM • NVMe SSD</sub><br>
+<sub><i>"If it doesn't run fast on a 15W APU, it isn't optimized."</i></sub>
 
 </div>
